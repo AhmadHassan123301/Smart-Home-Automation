@@ -1,0 +1,1 @@
+bool Device::getIsOn() const { return isOn; }

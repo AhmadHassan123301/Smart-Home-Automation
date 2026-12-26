@@ -6,3 +6,10 @@ std::string Device::getId() const { return id; }
 std::string Device::getName() const { return name; }
 double Device::getPowerWatts() const { return powerWatts; }
 bool Device::getIsOn() const { return isOn; }
+void Device::toggle() {
+    if (isOn) {
+        turnOff();
+    } else {
+        turnOn();
+    }
+}

@@ -11,7 +11,7 @@ public:
 
     void setBrightness(int level);
     int getBrightness() const;
-
+    std::string getDeviceType() const override;
     void turnOn() override;
     void turnOff() override;
     void showStatus() const override;

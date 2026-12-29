@@ -29,5 +29,8 @@ void Light::showStatus() const {
     std::cout << "[" << id << "] " << name
               << " | State: " << (isOn ? "ON" : "OFF")
               << " | Brightness: " << brightness << "%"
-              << " | Power: " << powerWatts << "W\n";
+              << " | Power: " << powerWatts << "W\n";             
+}
+std::string Light::getDeviceType() const {
+    return "Light";
 }
